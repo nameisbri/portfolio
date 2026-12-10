@@ -28,11 +28,11 @@ interface ProjectMeta {
 
 const leadProject: ProjectMeta = {
   id: "pn-level1-landing",
-  tech: "Astro, Preact, TypeScript, SCSS",
+  tech: "Astro, Preact, TypeScript, then WordPress and ACF",
   image: pnImage,
   featured: true,
   links: {
-    live: "https://precisionnutrition.com/nutrition-certification-level-1-register-now",
+    live: "https://www.precisionnutrition.com/nutrition-certification-level-1-register-now",
   },
 };
 
@@ -46,22 +46,19 @@ const pairProjects: ProjectMeta[] = [
     id: "pn-exit-popup",
     tech: "Astro, TypeScript, PostHog, Cloudflare",
     image: pnPopupImage,
-    links: {
-      live: "https://precisionnutrition.com/nutrition-certification-level-1-register-now",
-    },
   },
 ];
 
 const showcaseProject: ProjectMeta = {
   id: "discloser-ios",
-  tech: "React Native, iOS, Node.js, Express, MySQL, OCR",
+  tech: "React Native, Expo, TypeScript, Supabase, OCR",
   screens: [
     { src: discloserUpload, key: "upload" },
     { src: discloserDashboard, key: "dashboard" },
     { src: discloserShare, key: "share" },
   ],
   links: {
-    github: "https://github.com/nameisbri/discloser",
+    github: "https://github.com/nameisbri/discloser-ios",
     live: "https://discloser.app",
   },
 };

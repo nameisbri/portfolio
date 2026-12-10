@@ -50,23 +50,6 @@ const Tech = () => {
           })}
         </div>
 
-        <div className="tech__about">
-          <div className="tech__about-block">
-            <span className="tech__about-index" aria-hidden="true">
-              01
-            </span>
-            <h3 className="tech__about-title">{t.tech.whatTitle}</h3>
-            <p>{t.tech.whatBody}</p>
-          </div>
-
-          <div className="tech__about-block">
-            <span className="tech__about-index" aria-hidden="true">
-              02
-            </span>
-            <h3 className="tech__about-title">{t.tech.howTitle}</h3>
-            <p>{t.tech.howBody}</p>
-          </div>
-        </div>
       </motion.div>
     </section>
   );

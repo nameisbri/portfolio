@@ -1,5 +1,6 @@
 import "./App.scss";
 import Hero from "./components/sections/Hero";
+import About from "./components/sections/About";
 import Projects from "./components/sections/Projects";
 import Tech from "./components/sections/Tech";
 import Experience from "./components/sections/Experience";
@@ -19,6 +20,7 @@ function App() {
       </header>
       <main id="main-content" className="app__content" role="main">
         <Hero />
+        <About />
         <Projects />
         <Tech />
         <Experience />
