@@ -28,9 +28,12 @@ interface ProjectMeta {
 
 const leadProject: ProjectMeta = {
   id: "pn-level1-landing",
-  tech: "Astro, Preact, TypeScript, SCSS",
+  tech: "Astro, Preact, TypeScript, then WordPress and ACF",
   image: pnImage,
   featured: true,
+  links: {
+    live: "https://www.precisionnutrition.com/nutrition-certification-level-1-register-now",
+  },
 };
 
 const pairProjects: ProjectMeta[] = [
@@ -38,9 +41,6 @@ const pairProjects: ProjectMeta[] = [
     id: "pn-flex-2026",
     tech: "WordPress, PHP, ACF, SCSS, JavaScript",
     image: flexImage,
-    links: {
-      live: "https://www.precisionnutrition.com/nutrition-certification-level-1-register-now",
-    },
   },
   {
     id: "pn-exit-popup",

@@ -133,21 +133,21 @@ const en: Translations = {
     githubLabel: "GitHub",
     items: {
       "pn-level1-landing": {
-        title: "Precision Nutrition, Level 1 Certification landing page",
+        title: "Precision Nutrition, Level 1 Certification sales page",
         description:
-          "The main conversion page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. Built in Astro with Preact islands, so only the interactive parts load JavaScript and the rest of the page is plain HTML. I own it end to end: layout, content structure, responsive behaviour, performance, and the tracking on it.",
-        liveLabel: "Visit site",
+          "The main sales page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. I rebuilt it in Astro with Preact islands for its April 2026 launch, so only the interactive parts loaded JavaScript. Once the Flex template was ready, I moved the page into WordPress on it. I still update it for each monthly offer, from the pricing to the hero.",
+        liveLabel: "Visit the page",
       },
       "pn-flex-2026": {
         title: "Flex 2026, a sales page builder in WordPress",
         description:
           "A template of 18 modular ACF blocks that lets the marketing team assemble a full campaign page on their own. The Level 1 sales page runs on it today. Field groups are versioned in JSON and go through code review, required fields stop half-built sections reaching production, and the field notes are written for the person filling them in rather than for a developer. The blocks bring the Astro design system across to WordPress, fluid type and scroll animations included, so pages from either stack look the same.",
-        liveLabel: "See it live on the Level 1 page",
+        liveLabel: "Visit site",
       },
       "pn-exit-popup": {
         title: "Exit-intent lead capture",
         description:
-          "Ported off a WordPress plugin and rebuilt natively in Astro. The form posts to WordPress endpoints behind Cloudflare Turnstile, with nonce retry handling for the case where a cached page carries a stale token. PostHog events track impressions and submissions separately, so marketing can see where people drop between the two. Live in production and timed around the promo calendar.",
+          "Ported off a WordPress plugin and rebuilt natively in Astro. The form posts to WordPress endpoints behind Cloudflare Turnstile, with nonce retry handling for the case where a cached page carries a stale token. PostHog events track impressions and submissions separately, so marketing can see where people drop between the two. It launched in July 2026, timed around the promo calendar.",
         liveLabel: "See the page",
       },
       "discloser-ios": {
@@ -208,7 +208,7 @@ const en: Translations = {
         period: "Jul 2020 - Present",
         description: [
           "Build and maintain the marketing front end of a site with 100,000+ monthly visitors, including the Level 1 Certification page for a certification with 175,000+ coaches enrolled",
-          "Own the Astro and Preact islands build for the main conversion pages, from layout and content structure through performance and responsive behaviour",
+          "Rebuilt the Level 1 sales page in Astro with Preact islands, then moved it into WordPress on the Flex template, and update it for each monthly offer",
           "Build the authoring tooling the marketing team publishes with, including a template of 18 modular ACF blocks with versioned schemas and required-field guardrails",
           "Set up and maintain conversion tracking across GA4, PostHog, and GTM, including the event schema and the queries the marketing team reads results from",
         ],
