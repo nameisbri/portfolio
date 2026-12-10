@@ -30,6 +30,7 @@ export interface Translations {
     projects: string;
     about: string;
     contact: string;
+    resume: string;
     openMenu: string;
     closeMenu: string;
     english: string;
@@ -63,6 +64,7 @@ export interface Translations {
   };
   tech: {
     heading: string;
+    aboutHeading: string;
     groups: {
       development: { title: string; list: string };
       analytics: { title: string; list: string };
@@ -109,6 +111,7 @@ const en: Translations = {
     projects: "Work",
     about: "About",
     contact: "Contact",
+    resume: "Resume",
     openMenu: "Open menu",
     closeMenu: "Close menu",
     english: "English",
@@ -132,14 +135,14 @@ const en: Translations = {
       "pn-level1-landing": {
         title: "Precision Nutrition, Level 1 Certification landing page",
         description:
-          "The main conversion page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. Built in Astro with Preact islands, so the interactive parts ship as small islands and the rest of the page stays static. I own it end to end: layout, content structure, responsive behaviour, performance, and the tracking on it.",
+          "The main conversion page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. Built in Astro with Preact islands, so only the interactive parts load JavaScript and the rest of the page is plain HTML. I own it end to end: layout, content structure, responsive behaviour, performance, and the tracking on it.",
         liveLabel: "Visit site",
       },
       "pn-flex-2026": {
         title: "Flex 2026, a sales page builder in WordPress",
         description:
-          "A template of 18 modular ACF blocks that lets the marketing team assemble a full campaign page on their own. Field groups are versioned in JSON and go through code review, required fields stop half-built sections reaching production, and the field notes are written for the person filling them in rather than for a developer. The blocks port the Astro design system across to WordPress, fluid type and scroll animations included, matched across two separate CSS stacks.",
-        liveLabel: "Visit site",
+          "A template of 18 modular ACF blocks that lets the marketing team assemble a full campaign page on their own. The Level 1 sales page runs on it today. Field groups are versioned in JSON and go through code review, required fields stop half-built sections reaching production, and the field notes are written for the person filling them in rather than for a developer. The blocks bring the Astro design system across to WordPress, fluid type and scroll animations included, so pages from either stack look the same.",
+        liveLabel: "See it live on the Level 1 page",
       },
       "pn-exit-popup": {
         title: "Exit-intent lead capture",
@@ -148,10 +151,10 @@ const en: Translations = {
         liveLabel: "See the page",
       },
       "discloser-ios": {
-        title: "Discloser - Mobile App",
+        title: "Discloser, a privacy-first iOS app",
         description:
-          "A privacy-first React Native iOS app for sharing sensitive health information, with OCR document verification, time-limited QR sharing, and risk-based reminders. Designed and built end to end, currently in App Store review.",
-        liveLabel: "Visit Landing Page",
+          "A React Native iOS app for sharing sensitive health information, with OCR document verification, time-limited QR sharing, and risk-based reminders. Designed and built end to end, currently in App Store review.",
+        liveLabel: "Visit the landing page",
       },
     },
     screenLabels: {
@@ -168,6 +171,7 @@ const en: Translations = {
   },
   tech: {
     heading: "Skills",
+    aboutHeading: "About",
     groups: {
       development: {
         title: "Development",
@@ -175,15 +179,15 @@ const en: Translations = {
       },
       analytics: {
         title: "Analytics",
-        list: "Google Tag Manager, GA4, PostHog, Cookiebot and consent mode, data layer design, event schema and naming, conversion tracking",
+        list: "Google Tag Manager, GA4, PostHog, Cookiebot and consent mode, Data layer design, Event schema and naming, Conversion tracking",
       },
       design: {
         title: "Design",
-        list: "Figma, design systems, UX/UI, prototyping, responsive and accessible interfaces",
+        list: "Figma, Design systems, UX/UI, Prototyping, Responsive and accessible interfaces",
       },
       tools: {
         title: "Tools and Workflow",
-        list: "Git, Claude Code, Cursor, MCP servers, Agile, Jira",
+        list: "Git, Claude Code, Cursor, MCP servers",
       },
     },
     whatTitle: "What I Build",
@@ -216,8 +220,8 @@ const en: Translations = {
         period: "2026 - Present",
         description: [
           "Run a product studio delivering strategy, design, and development for founders and small teams, from brand and interface through full-stack build and deployment",
-          "Delivered sites and custom CMSs for Yellow Brolly Co., Walkercraft, and Maxc Solutions, each with analytics and search setup so the client can attribute their leads",
-          "Built an automated lead pipeline for Walkercraft in Astro and FastAPI, scoring inbound enquiries, drafting replies for approval, and running follow-ups on a schedule",
+          "Delivered sites and custom CMSs for small businesses, each with analytics and search setup so the client can attribute their leads",
+          "Built an automated lead pipeline for a client in Astro and FastAPI, scoring inbound enquiries, drafting replies for approval, and running follow-ups on a schedule",
         ],
       },
       {
@@ -261,7 +265,7 @@ const en: Translations = {
   contact: {
     heading: "Get in Touch",
     subtitle:
-      "I work on the front end of marketing platforms. The pages, the tooling the marketing team publishes with, and the tracking that measures both. Most of that has been at Precision Nutrition for the past six years. If you are hiring for something in that shape, or want to talk through a problem you are stuck on, send me a note.",
+      "I work on the front end of marketing platforms. The pages, the tooling the marketing team publishes with, and the tracking that measures both. Most of that has been at Precision Nutrition for the past six years. If you're hiring for a role like this, or want to talk through a problem you're stuck on, send me a note.",
     orDirect: "Or reach me directly",
     remote: "Toronto, ON · Hybrid or remote",
     nameLabel: "Name *",
@@ -269,11 +273,11 @@ const en: Translations = {
     emailLabel: "Email *",
     emailPlaceholder: "your@email.com",
     messageLabel: "Message *",
-    messagePlaceholder: "Tell me what you are working on.",
+    messagePlaceholder: "Tell me what you're working on.",
     send: "Send message",
     sending: "Sending...",
     sent: "Message sent",
-    success: "Thanks. I will get back to you soon.",
+    success: "Thanks. I'll get back to you soon.",
     error:
       "Something went wrong. Please try again, or email me directly at",
   },
@@ -288,6 +292,7 @@ const pt: Translations = {
     projects: "Projetos",
     about: "Sobre",
     contact: "Contacto",
+    resume: "CV",
     openMenu: "Abrir menu",
     closeMenu: "Fechar menu",
     english: "Inglês",
@@ -327,7 +332,7 @@ const pt: Translations = {
         liveLabel: "Visitar Site",
       },
       "discloser-ios": {
-        title: "Discloser - Aplicação Móvel",
+        title: "Discloser, uma aplicação iOS focada na privacidade",
         description:
           "Uma aplicação iOS em React Native, focada na privacidade, para partilhar informação de saúde sensível, com verificação de documentos por OCR, partilha por QR com tempo limitado e lembretes baseados em risco. Concebida e construída de início ao fim, atualmente em revisão na App Store.",
         liveLabel: "Visitar Landing Page",
@@ -340,13 +345,14 @@ const pt: Translations = {
     },
     neblina: {
       heading: "Neblina",
-      body: "Também tenho a Neblina, um estúdio de produto. Quando um projeto precisa de mais do que uma pessoa em estratégia, design e engenharia, é aí que ele vive. O trabalho concluído para clientes inclui a Yellow Brolly Co. e a Walkercraft.",
+      body: "Também tenho a Neblina, um estúdio de produto. Quando um projeto precisa de mais do que uma pessoa em estratégia, design e engenharia, é aí que ele vive.",
       link: "Ver trabalho com clientes na Neblina",
       imageAlt: "Neblina estúdio de produto — página inicial",
     },
   },
   tech: {
     heading: "Competências",
+    aboutHeading: "Sobre",
     groups: {
       development: {
         title: "Desenvolvimento",

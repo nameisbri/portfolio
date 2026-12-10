@@ -69,10 +69,19 @@ const Navbar = () => {
               <a href="#projects" onClick={handleNavClick}>{t.nav.projects}</a>
             </li>
             <li className="navbar__item" role="menuitem">
-              <a href="#skills" onClick={handleNavClick}>{t.nav.about}</a>
+              <a href="#about" onClick={handleNavClick}>{t.nav.about}</a>
             </li>
             <li className="navbar__item" role="menuitem">
               <a href="#contact" onClick={handleNavClick}>{t.nav.contact}</a>
+            </li>
+            <li className="navbar__item" role="menuitem">
+              <a
+                href="/Resume_Gabriela_Barreira.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t.nav.resume}
+              </a>
             </li>
           </ul>
 

@@ -34,11 +34,11 @@
       }
     }
 
-    // Mobile-app project: text on top, a fanned trio of phone screens below.
+    // Text on the left, a smaller fanned trio of phone screens on the right.
     &--showcase {
-      display: flex;
-      flex-direction: column;
-      gap: $spacing-lg;
+      @include respond-to(md) {
+        grid-template-columns: 1fr 1fr;
+      }
 
       .projects__info {
         order: -1;
@@ -92,10 +92,10 @@
   }
 
   &__phone {
-    flex: 0 1 196px;
+    flex: 0 1 150px;
     min-width: 0;
-    max-width: 196px;
-    border-radius: 22px;
+    max-width: 150px;
+    border-radius: 18px;
     overflow: hidden;
     background: $color-surface;
     border: 1px solid $color-border-warm;
@@ -104,7 +104,7 @@
 
     &:nth-child(1) {
       z-index: 1;
-      margin-right: -32px;
+      margin-right: -28px;
       transform: translateY(22px) rotate(-4deg);
       transform-origin: bottom right;
     }
@@ -116,7 +116,7 @@
 
     &:nth-child(3) {
       z-index: 1;
-      margin-left: -32px;
+      margin-left: -28px;
       transform: translateY(22px) rotate(4deg);
       transform-origin: bottom left;
     }
