@@ -132,13 +132,13 @@ const en: Translations = {
       "pn-level1-landing": {
         title: "Precision Nutrition, Level 1 Certification landing page",
         description:
-          "The main conversion page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. Built in Astro with Preact islands, so the interactive parts ship as small islands and the rest of the page stays static. I own it end to end: layout, content structure, responsive behaviour, performance, and the tracking on it.",
+          "The main sign-up page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. Built in Astro and rendered on Cloudflare Workers, with Preact islands for the interactive parts so the rest of the page stays static. I own it end to end: 22 sections of layout and content, a monthly promo system that moves each offer from launch to close, accessibility and performance fixes, and the tracking on it.",
         liveLabel: "Visit site",
       },
       "pn-flex-2026": {
         title: "Flex 2026, a sales page builder in WordPress",
         description:
-          "A template of 18 modular ACF blocks that lets the marketing team assemble a full campaign page on their own. Field groups are versioned in JSON and go through code review, required fields stop half-built sections reaching production, and the field notes are written for the person filling them in rather than for a developer. The blocks port the Astro design system across to WordPress, fluid type and scroll animations included, matched across two separate CSS stacks.",
+          "A template of 18 modular ACF blocks that lets the marketing team assemble a full campaign page on their own. Field groups are versioned in JSON and go through code review, required fields stop half-built sections reaching production, and the field notes are written for the person filling them in rather than for a developer. The blocks port the Astro design system across to WordPress, fluid type and scroll animations included, matched across two separate CSS stacks. Design tokens let the same blocks carry other brands, so the team can build co-branded pages too.",
         liveLabel: "Visit site",
       },
       "pn-exit-popup": {
@@ -171,11 +171,11 @@ const en: Translations = {
     groups: {
       development: {
         title: "Development",
-        list: "React, TypeScript, JavaScript, Astro, Preact, Node.js, Express, WordPress, PHP, ACF, SCSS, GSAP, Supabase/Postgres, MySQL, React Native, Vite, Webpack",
+        list: "React, TypeScript, JavaScript, Next.js, Astro, Preact, Tailwind, SCSS, GSAP, WordPress, PHP, ACF, Payload, Node.js, Express, Python, FastAPI, Supabase, Postgres, MySQL, Cloudflare Workers, React Native, Expo, Vite",
       },
       analytics: {
         title: "Analytics",
-        list: "Google Tag Manager, GA4, PostHog, Cookiebot and consent mode, data layer design, event schema and naming, conversion tracking",
+        list: "Google Tag Manager, GA4, PostHog and HogQL, Search Console, Ahrefs, Cookiebot and consent mode, data layer design, event schema and naming, conversion tracking",
       },
       design: {
         title: "Design",
@@ -183,7 +183,7 @@ const en: Translations = {
       },
       tools: {
         title: "Tools and Workflow",
-        list: "Git, Claude Code, Cursor, MCP servers, Agile, Jira",
+        list: "Git, GitHub Actions, Claude Code, Cursor, MCP servers, Linear, Notion, Jira",
       },
     },
     whatTitle: "What I Build",
@@ -204,9 +204,11 @@ const en: Translations = {
         period: "Jul 2020 - Present",
         description: [
           "Build and maintain the marketing front end of a site with 100,000+ monthly visitors, including the Level 1 Certification page for a certification with 175,000+ coaches enrolled",
-          "Own the Astro and Preact islands build for the main conversion pages, from layout and content structure through performance and responsive behaviour",
+          "Own the Astro and Preact islands build for the main conversion pages, rendered on Cloudflare Workers, from layout and content structure through performance and responsive behaviour",
+          "Design and build pre-launch and sales pages for an upcoming program in Next.js with Payload and in WordPress, with structured data and attribution on every signup",
           "Build the authoring tooling the marketing team publishes with, including a template of 18 modular ACF blocks with versioned schemas and required-field guardrails",
           "Set up and maintain conversion tracking across GA4, PostHog, and GTM, including the event schema and the queries the marketing team reads results from",
+          "Built an automated weekly search report from Search Console, PostHog, and Ahrefs data that flags pages rising, falling, or close to ranking, running on GitHub Actions with 227 tests",
         ],
       },
       {
@@ -216,7 +218,8 @@ const en: Translations = {
         period: "2026 - Present",
         description: [
           "Run a product studio delivering strategy, design, and development for founders and small teams, from brand and interface through full-stack build and deployment",
-          "Delivered sites and custom CMSs for Yellow Brolly Co., Walkercraft, and Maxc Solutions, each with analytics and search setup so the client can attribute their leads",
+          "Delivered sites for Yellow Brolly Co., Walkercraft, and Maxc Solutions, each with analytics and search setup so the client can attribute their leads",
+          "Built the CMS those three sites run on, in Next.js and Supabase, with magic-link login and a script that picks up editable fields from the code",
           "Built an automated lead pipeline for Walkercraft in Astro and FastAPI, scoring inbound enquiries, drafting replies for approval, and running follow-ups on a schedule",
         ],
       },
