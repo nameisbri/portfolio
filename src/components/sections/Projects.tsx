@@ -32,7 +32,7 @@ const leadProject: ProjectMeta = {
   image: pnImage,
   featured: true,
   links: {
-    live: "https://precisionnutrition.com/nutrition-certification-level-1-register-now",
+    live: "https://www.precisionnutrition.com/nutrition-certification-level-1-register-now",
   },
 };
 
@@ -47,7 +47,7 @@ const pairProjects: ProjectMeta[] = [
     tech: "Astro, TypeScript, PostHog, Cloudflare",
     image: pnPopupImage,
     links: {
-      live: "https://precisionnutrition.com/nutrition-certification-level-1-register-now",
+      live: "https://www.precisionnutrition.com/nutrition-certification-level-1-register-now",
     },
   },
 ];

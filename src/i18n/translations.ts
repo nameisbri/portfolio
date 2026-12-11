@@ -132,7 +132,7 @@ const en: Translations = {
       "pn-level1-landing": {
         title: "Precision Nutrition, Level 1 Certification landing page",
         description:
-          "The main sign-up page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. Built in Astro and rendered on Cloudflare Workers, with Preact islands for the interactive parts so the rest of the page stays static. I own it end to end: 22 sections of layout and content, a monthly promo system that moves each offer from launch to close, accessibility and performance fixes, and the tracking on it.",
+          "The main sign-up page for PN's Level 1 Certification, which has 175,000+ coaches enrolled. I built it in Astro, rendered on Cloudflare Workers, with Preact islands for the interactive parts so the rest of the page stayed static. I owned it end to end: 22 sections of layout and content, a monthly promo system that moves each offer from launch to close, accessibility and performance fixes, and the tracking on it. It now runs on WordPress, on the Flex 2026 block builder.",
         liveLabel: "Visit site",
       },
       "pn-flex-2026": {
@@ -204,8 +204,8 @@ const en: Translations = {
         period: "Jul 2020 - Present",
         description: [
           "Build and maintain the marketing front end of a site with 100,000+ monthly visitors, including the Level 1 Certification page for a certification with 175,000+ coaches enrolled",
-          "Own the Astro and Preact islands build for the main conversion pages, rendered on Cloudflare Workers, from layout and content structure through performance and responsive behaviour",
-          "Design and build pre-launch and sales pages for an upcoming program in Next.js with Payload and in WordPress, with structured data and attribution on every signup",
+          "Built the main conversion pages in Astro and Preact islands on Cloudflare Workers, then moved the Level 1 page to WordPress on the 18-block builder",
+          "Designed and built the launch pages for the GLP-1 Coaching Certification on glpcoaching.com and precisionnutrition.com, in Next.js with Payload and in WordPress, with structured data and attribution on every signup",
           "Build the authoring tooling the marketing team publishes with, including a template of 18 modular ACF blocks with versioned schemas and required-field guardrails",
           "Set up and maintain conversion tracking across GA4, PostHog, and GTM, including the event schema and the queries the marketing team reads results from",
           "Built an automated weekly search report from Search Console, PostHog, and Ahrefs data that flags pages rising, falling, or close to ranking, running on GitHub Actions with 227 tests",
